@@ -1,4 +1,5 @@
+Model name:                              AMD Ryzen 3 2200U with Radeon Vega Mobile Gfx
 Thread: 4
                total        used        free      shared  buff/cache   available
-Mem:           5.2Gi       763Mi       4.2Gi        49Mi       488Mi       4.5Gi
+Mem:           5.2Gi       953Mi       3.9Gi        49Mi       631Mi       4.3Gi
 Docker version 29.10.2, build 57d3ebd
